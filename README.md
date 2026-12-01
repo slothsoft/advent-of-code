@@ -35,6 +35,11 @@ On December 1st, do this:
 
 
 
+# 2026
+
+<a href="./2026/01"><img src="./Calendar/Tiles/2026/01.svg" width="150px"></a>
+
+
 # 2025
 
 <a href="./2025/01"><img src="./Calendar/Tiles/2025/01.svg" width="150px"></a>

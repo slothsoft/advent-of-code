@@ -1,6 +1,11 @@
 {
   "CodeSets": [
     {
+      "Year": "2026",
+      "Language": "C#",
+      "Directory": "2026"
+    },
+    {
       "Year": "2025",
       "Language": "C#",
       "Directory": "2025"
