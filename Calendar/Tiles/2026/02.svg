@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 128 160"
+   version="1.1"
+   id="svg13"
+   sodipodi:docname="blÃ¼hmchen.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <path
+     d="M64 84 C64 104 61 125 68 151"
+     fill="none"
+     stroke="#438653"
+     stroke-width="6"
+     stroke-linecap="round"
+     id="path1" />
+  <path
+     d="M65 124 C48 108 34 113 32 130            C46 137 57 135 65 124Z"
+     fill="#70aa68"
+     stroke="#438653"
+     stroke-width="2"
+     id="path2" />
+  <path
+     d="M66 139 C82 121 96 126 99 141            C85 150 74 148 66 139Z"
+     fill="#70aa68"
+     stroke="#438653"
+     stroke-width="2"
+     id="path3" />
+  <g
+     fill="#FFFFFF"
+     stroke="#000000"
+     stroke-width="4"
+     id="g12">
+    <ellipse cx="64" cy="27" rx="13" ry="21"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(36 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(72 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(108 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(144 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(180 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(216 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(252 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(288 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(320 64 64)"/>
+  </g>
+  <g
+     fill="#3572A5"
+	 fill-opacity="0.5"
+     stroke="#3572A5"
+	 stroke-opacity="0.5"
+     stroke-width="4"
+     id="g12">
+    <ellipse cx="64" cy="27" rx="13" ry="21"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(36 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(72 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(108 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(144 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(180 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(216 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(252 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(288 64 64)"/>
+    <ellipse cx="64" cy="27" rx="13" ry="21" transform="rotate(320 64 64)"/>
+  </g>
+  <circle
+     cx="64"
+     cy="64"
+     r="30"
+     fill="#f7ce55"
+     stroke="#d59b35"
+     stroke-width="2"
+     id="circle12" />
+  <circle
+     cx="50"
+     cy="50"
+     r="7"
+     fill="#fff0a0"
+     id="circle13" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:7.17191px;line-height:1.25;font-family:Calibri;-inkscape-font-specification:Calibri;letter-spacing:0px;word-spacing:0px;fill:#1a3521;fill-opacity:1;stroke:none;stroke-width:0.537894"
+     x="-159.45793"
+     y="49.888042"
+     id="text4554"
+     transform="matrix(-0.18408514,-1.1190643,0.86142855,-0.19559463,0,0)">         <tspan
+   id="tspan1"
+   style="stroke-width:0.537894;fill:#1a3521;fill-opacity:1">Day 02</tspan></text>
+  <text
+     xml:space="preserve"
+     x="28.826025"
+     y="133.33293"
+     id="text4558-1-2"
+     style="font-size:33.8409px;stroke-width:2.82008"
+     transform="rotate(-8.3202583)"><tspan
+       text-anchor="middle"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:5.96916px;line-height:1;font-family:Calibri;-inkscape-font-specification:'Calibri Bold';fill:#ffffff;fill-opacity:1;stroke-width:0.746144"
+       id="tspan4560-0-5">Python</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1;font-family:Calibri;-inkscape-font-specification:Calibri;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.999999"
+     id="text4558-1"
+     x="18.724377"
+     y="39.495132">         <tspan
+   id="tspan4556-3"
+   x="47.070827"
+   y="62.172295"
+   style="font-size:8.00001px;stroke-width:0.999999">01:48:14</tspan>         <tspan
+   x="47.070827"
+   y="73.510887"
+   style="font-size:8.00001px;stroke-width:0.999999"
+   id="tspan4560-0">02:15:58</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.00001px;line-height:1;font-family:Calibri;-inkscape-font-specification:'Calibri Bold';fill:#999999;fill-opacity:1;stroke-width:0.999999"
+     id="text4558"
+     x="34.191971"
+     y="33.361362"><tspan
+       sodipodi:role="line"
+       id="tspan13"
+       x="37.971504"
+       y="33.361362">         <tspan
+   id="tspan4556"
+   x="37.971504"
+   y="56.038525"
+   style="stroke-width:0.999999">Part 1:</tspan></tspan><tspan
+       sodipodi:role="line"
+       id="tspan14"
+       x="37.971504"
+       y="41.361374">        <tspan
+   x="37.971504"
+   y="67.377113"
+   id="tspan4560"
+   style="stroke-width:0.999999">Part 2:</tspan></tspan></text>
+</svg>

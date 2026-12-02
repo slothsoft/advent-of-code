@@ -6,6 +6,12 @@
       "Directory": "2026"
     },
     {
+      "Year": "2026",
+      "Day": "2",
+      "Language": "Python",
+      "Directory": "2026/02"
+    },
+    {
       "Year": "2025",
       "Language": "C#",
       "Directory": "2025"
